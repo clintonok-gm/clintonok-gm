@@ -1,0 +1,13 @@
+{
+  "name": "municipal-meetings",
+  "version": "0.1.0",
+  "description": "Agenda and minutes management for municipal government meetings.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}

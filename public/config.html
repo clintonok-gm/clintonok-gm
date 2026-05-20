@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Officials Config</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="config-shell">
+      <header class="config-header">
+        <div class="brand config-brand">
+          <span class="brand-mark">M</span>
+          <div>
+            <strong>Officials Config</strong>
+            <span>Default people for agendas and minutes</span>
+          </div>
+        </div>
+        <div class="toolbar">
+          <a class="button-link" href="/">Back to meetings</a>
+          <button id="saveConfigBtn" class="strong" type="button">Save config</button>
+        </div>
+      </header>
+
+      <main class="config-panel">
+        <section class="config-grid" aria-label="Officials">
+          <label>
+            <span>Mayor / chair</span>
+            <input id="mayorChair" autocomplete="name">
+          </label>
+          <label>
+            <span>Council member 1</span>
+            <input class="council-member" data-index="0" autocomplete="name">
+          </label>
+          <label>
+            <span>Council member 2</span>
+            <input class="council-member" data-index="1" autocomplete="name">
+          </label>
+          <label>
+            <span>Council member 3</span>
+            <input class="council-member" data-index="2" autocomplete="name">
+          </label>
+          <label>
+            <span>Council member 4</span>
+            <input class="council-member" data-index="3" autocomplete="name">
+          </label>
+          <label>
+            <span>City manager</span>
+            <input id="cityManager" autocomplete="name">
+          </label>
+          <label>
+            <span>Clerk</span>
+            <input id="clerk" autocomplete="name">
+          </label>
+          <label>
+            <span>City attorney</span>
+            <input id="cityAttorney" autocomplete="name">
+          </label>
+        </section>
+
+        <section class="preview-panel">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Preview</span>
+              <h2>Default attendees</h2>
+            </div>
+          </div>
+          <textarea id="attendeePreview" readonly></textarea>
+        </section>
+      </main>
+    </div>
+
+    <script src="/config.js"></script>
+  </body>
+</html>

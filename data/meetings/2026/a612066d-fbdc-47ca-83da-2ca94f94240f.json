@@ -1,0 +1,110 @@
+{
+  "id": "a612066d-fbdc-47ca-83da-2ca94f94240f",
+  "title": "Regular Council Meeting",
+  "meetingDate": "2026-05-12",
+  "location": "Council Chambers",
+  "status": "ready",
+  "attendees": [
+    "David Berrong",
+    "Art Lloyd",
+    "Erin Adams",
+    "Ernesto Villinuevo",
+    "Ernie Dowdell",
+    "Robert Johnston",
+    "Amy Jones",
+    "Ryan Meacham"
+  ],
+  "agendas": [
+    {
+      "id": "31b052b2-3292-44c6-8705-10cfc6ff2afc",
+      "authority": "City Council",
+      "title": "Regular Council Meeting",
+      "memberTitle": "Council Members",
+      "chairTitle": "Chair",
+      "sections": [
+        {
+          "id": "813948da-c595-406f-87a3-af8fc44d8b09",
+          "title": "Call to Order",
+          "items": [
+            {
+              "id": "11db3249-0837-44e2-a4de-4c720249203d",
+              "title": "Roll call and quorum",
+              "description": "Confirm attendance and establish quorum.",
+              "action": "completed",
+              "motionBy": "",
+              "secondBy": "",
+              "vote": "Quorum established",
+              "comments": "Meeting called to order at 6:00 PM.",
+              "attachments": []
+            }
+          ]
+        },
+        {
+          "id": "d11ae044-05ab-4aaf-bc36-8ca3360ceb13",
+          "title": "Consent Agenda",
+          "items": [
+            {
+              "id": "2a3e04d7-a270-420a-8835-11abc0e8fb80",
+              "title": "Approve prior meeting minutes",
+              "description": "Review and approve minutes from the prior regular meeting.",
+              "action": "approved",
+              "motionBy": "Art Lloyd",
+              "secondBy": "Erin Adams",
+              "vote": "4-0",
+              "comments": "Approved without amendment.",
+              "attachments": []
+            },
+            {
+              "id": "9a67c077-cbe9-4904-adf4-f0a324940063",
+              "title": "Approve claims register",
+              "description": "Review monthly claims register.",
+              "action": "approved",
+              "motionBy": "Ernie Dowdell",
+              "secondBy": "Ernesto Villinuevo",
+              "vote": "4-0",
+              "comments": "Finance Director noted one corrected vendor address.",
+              "attachments": []
+            }
+          ]
+        },
+        {
+          "id": "d943e911-1852-4421-b84c-b27332b1ae68",
+          "title": "Action Items",
+          "items": [
+            {
+              "id": "90aac8d5-a210-4207-a20d-e2f4bb731735",
+              "title": "Downtown sidewalk repair contract",
+              "description": "Consider award of contract for priority sidewalk panels.",
+              "action": "tabled",
+              "motionBy": "",
+              "secondBy": "",
+              "vote": "4-0",
+              "comments": "Tabled pending updated construction schedule.",
+              "attachments": []
+            }
+          ]
+        },
+        {
+          "id": "dfdeca06-8cc5-43d9-be3c-46823234d9d5",
+          "title": "Adjourn",
+          "items": [
+            {
+              "id": "84b92d29-8484-403b-bc90-1d4d7a0b15bb",
+              "title": "Motion to Adjourn",
+              "description": "",
+              "action": "denied",
+              "motionBy": "Ernie Dowdell",
+              "secondBy": "Ernesto Villinuevo",
+              "vote": "",
+              "comments": "Still here...",
+              "attachments": []
+            }
+          ]
+        }
+      ],
+      "summary": "Approved consent agenda items and tabled the sidewalk repair contract pending additional scheduling information."
+    }
+  ],
+  "createdAt": "2026-05-19T20:17:45.685Z",
+  "updatedAt": "2026-05-20T15:37:04.808Z"
+}

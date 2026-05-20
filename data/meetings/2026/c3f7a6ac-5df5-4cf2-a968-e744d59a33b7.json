@@ -1,0 +1,138 @@
+{
+  "id": "c3f7a6ac-5df5-4cf2-a968-e744d59a33b7",
+  "title": "Regular Council Meeting",
+  "meetingDate": "2026-05-19",
+  "location": "Council Chambers",
+  "status": "draft",
+  "attendees": [
+    "David Berrong",
+    "Art Lloyd",
+    "Erin Adams",
+    "Ernesto Villinuevo",
+    "Ernie Dowdell",
+    "Robert Johnston",
+    "Amy Jones",
+    "Ryan Meacham"
+  ],
+  "agendas": [
+    {
+      "id": "48c801a7-1ba7-468c-be9f-7a36e7f4c499",
+      "authority": "City Council",
+      "title": "Regular Council Meeting",
+      "memberTitle": "Council Members",
+      "chairTitle": "Chair",
+      "sections": [
+        {
+          "id": "ed95ee58-9839-4286-b0b9-ba4094a4fca8",
+          "title": "Call to Order",
+          "items": [
+            {
+              "id": "cbdb6d0c-caa7-4357-96e6-316811d703fb",
+              "title": "Roll call and quorum",
+              "description": "Confirm attendance and establish quorum.",
+              "action": "pending",
+              "motionBy": "",
+              "secondBy": "",
+              "vote": "",
+              "comments": "",
+              "attachments": []
+            }
+          ]
+        },
+        {
+          "id": "a1e08394-28e4-4e5d-8030-f97f9bd7cdd1",
+          "title": "Consent Agenda",
+          "items": [
+            {
+              "id": "c552b99b-e847-4b00-8c16-e4d07ca0919d",
+              "title": "Approve prior meeting minutes",
+              "description": "Review and approve minutes from the prior regular meeting.",
+              "action": "pending",
+              "motionBy": "",
+              "secondBy": "",
+              "vote": "",
+              "comments": "",
+              "attachments": []
+            },
+            {
+              "id": "5aa678e8-4348-4aef-a727-a8f359a9f688",
+              "title": "Approve claims register",
+              "description": "Review monthly claims register.",
+              "action": "pending",
+              "motionBy": "",
+              "secondBy": "",
+              "vote": "",
+              "comments": "",
+              "attachments": []
+            }
+          ]
+        },
+        {
+          "id": "a1beea85-12ea-40e0-8ff7-6206ce913c55",
+          "title": "Action Items",
+          "items": [
+            {
+              "id": "a113c8b4-5aef-4c54-a377-4146c49d4f74",
+              "title": "Downtown sidewalk repair contract",
+              "description": "Consider award of contract for priority sidewalk panels.",
+              "action": "pending",
+              "motionBy": "",
+              "secondBy": "",
+              "vote": "",
+              "comments": "",
+              "attachments": []
+            }
+          ]
+        },
+        {
+          "id": "02fcadf9-e97d-42c2-bae7-2573534fcdbf",
+          "title": "Adjourn",
+          "items": [
+            {
+              "id": "33ad6f3f-e907-4be1-ab1a-24fc8322f403",
+              "title": "New agenda item",
+              "description": "",
+              "action": "pending",
+              "motionBy": "",
+              "secondBy": "",
+              "vote": "",
+              "comments": "",
+              "attachments": []
+            }
+          ]
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "id": "4d36ac0a-8edd-4b61-8c2b-7a1f2d1d29de",
+      "authority": "Airport Authority",
+      "title": "Regular Agenda",
+      "memberTitle": "Council Members",
+      "chairTitle": "Chair",
+      "sections": [
+        {
+          "id": "156fb333-48d7-4ad0-a828-34727edcc8fc",
+          "title": "New Section",
+          "items": [
+            {
+              "id": "2c74fb91-7528-4f4e-8b63-f44a14a8c093",
+              "title": "New agenda item",
+              "description": "",
+              "action": "pending",
+              "motionBy": "",
+              "secondBy": "",
+              "vote": "",
+              "comments": "",
+              "attachments": []
+            }
+          ]
+        }
+      ],
+      "summary": ""
+    }
+  ],
+  "sourceMeetingId": "a612066d-fbdc-47ca-83da-2ca94f94240f",
+  "createdAt": "2026-05-19T20:52:15.902Z",
+  "updatedAt": "2026-05-20T15:37:04.810Z"
+}

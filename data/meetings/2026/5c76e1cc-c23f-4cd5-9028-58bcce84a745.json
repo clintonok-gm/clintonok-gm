@@ -1,0 +1,369 @@
+{
+  "id": "5c76e1cc-c23f-4cd5-9028-58bcce84a745",
+  "title": "Regular Council Meeting",
+  "meetingDate": "2026-06-02",
+  "location": "Council Chambers",
+  "status": "draft",
+  "attendees": [
+    "David Berrong",
+    "Art Lloyd",
+    "Erin Adams",
+    "Ernesto Villinuevo",
+    "Ernie Dowdell",
+    "Robert Johnston",
+    "Amy Jones",
+    "Ryan Meacham"
+  ],
+  "agendas": [
+    {
+      "id": "5d8e0a0f-bda5-4824-98f5-f6d2e34335f0",
+      "authority": "Airport Authority",
+      "title": "Regular Agenda",
+      "memberTitle": "Council Members",
+      "chairTitle": "Chair",
+      "sections": [
+        {
+          "id": "72b38a45-dbbd-4aa8-84b0-cdeaf17f81f6",
+          "title": "Call to Order",
+          "items": []
+        },
+        {
+          "id": "58a31338-d5a4-4817-8cc9-48b0de8610ac",
+          "title": "Consent Agenda",
+          "items": []
+        },
+        {
+          "id": "9a2c9cfe-9978-4663-ae2e-104d67aad97e",
+          "title": "Action Items",
+          "items": []
+        },
+        {
+          "id": "a57b524f-1b89-481f-b187-00eedf60deb4",
+          "title": "New Business",
+          "items": []
+        },
+        {
+          "id": "f74cc75e-77d9-4114-8141-a29dd5317a9a",
+          "title": "Council Comments",
+          "items": []
+        },
+        {
+          "id": "e0308495-68d4-43cd-9031-3832d9d6d3ff",
+          "title": "Manager's Comments",
+          "items": []
+        },
+        {
+          "id": "6dcb14b5-1a49-402b-ad50-3336de973978",
+          "title": "Audience Participation",
+          "items": []
+        },
+        {
+          "id": "553f90fb-c27f-4fa1-b1f3-2c443264b735",
+          "title": "Adjournment",
+          "items": []
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "id": "fee67a8c-58f8-4819-851d-253cdea209b0",
+      "authority": "Industrial Authority",
+      "title": "Regular Agenda",
+      "memberTitle": "Council Members",
+      "chairTitle": "Chair",
+      "sections": [
+        {
+          "id": "d99407f7-282f-4611-9fb1-4237c7644dc8",
+          "title": "Call to Order",
+          "items": []
+        },
+        {
+          "id": "5fd8082e-3719-4ec5-a92d-8023d6f236ab",
+          "title": "Consent Agenda",
+          "items": []
+        },
+        {
+          "id": "926f5f00-82a8-4922-8415-38ef70817bf5",
+          "title": "Action Items",
+          "items": []
+        },
+        {
+          "id": "5cd61dfa-0330-4e98-bf1b-a13ac258b7c1",
+          "title": "New Business",
+          "items": []
+        },
+        {
+          "id": "2ee9ace3-49b1-445b-99d5-01a78118d41f",
+          "title": "Council Comments",
+          "items": []
+        },
+        {
+          "id": "37fa3c6d-1f9f-464c-acd1-100cbc44393e",
+          "title": "Manager's Comments",
+          "items": []
+        },
+        {
+          "id": "d62c40d9-8510-4829-94fb-5d90d853a9d9",
+          "title": "Audience Participation",
+          "items": []
+        },
+        {
+          "id": "aa2588c2-097f-4210-baaa-28bd1656d284",
+          "title": "Adjournment",
+          "items": []
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "id": "d79dc4eb-60e6-4af6-8a21-4f25d9461065",
+      "authority": "Public Works Authority",
+      "title": "Regular Agenda",
+      "memberTitle": "Council Members",
+      "chairTitle": "Chair",
+      "sections": [
+        {
+          "id": "2c6575c1-ae55-4606-9f9c-107b0dc4d929",
+          "title": "Call to Order",
+          "items": []
+        },
+        {
+          "id": "6398fe48-0cad-45f4-aebb-c50bde18a06e",
+          "title": "Consent Agenda",
+          "items": []
+        },
+        {
+          "id": "58b4718f-cc60-499d-9e9e-d2891e2a3e69",
+          "title": "Action Items",
+          "items": []
+        },
+        {
+          "id": "149fd38a-fbcb-4e10-8b13-15076b8fb8e5",
+          "title": "New Business",
+          "items": []
+        },
+        {
+          "id": "d1e8561d-1454-40cc-b15a-b472cddb53db",
+          "title": "Council Comments",
+          "items": []
+        },
+        {
+          "id": "0d259584-7716-4f07-aeeb-3bb9020424b8",
+          "title": "Manager's Comments",
+          "items": []
+        },
+        {
+          "id": "b944945d-a2d3-434f-a9eb-7cb3195f801e",
+          "title": "Audience Participation",
+          "items": []
+        },
+        {
+          "id": "7134b59d-a112-4222-b9f6-8249cb5935ed",
+          "title": "Adjournment",
+          "items": []
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "id": "71745cdb-b2ca-45d7-928d-175e73f46a26",
+      "authority": "Recreation Authority",
+      "title": "Regular Agenda",
+      "memberTitle": "Council Members",
+      "chairTitle": "Chair",
+      "sections": [
+        {
+          "id": "47e8f68b-ea53-4209-a423-9b36710720af",
+          "title": "Call to Order",
+          "items": []
+        },
+        {
+          "id": "7f6c3e98-3c00-4562-b796-ce06ff973f65",
+          "title": "Consent Agenda",
+          "items": []
+        },
+        {
+          "id": "eed6a8f9-bab6-461d-983c-c1ff5a640f64",
+          "title": "Action Items",
+          "items": []
+        },
+        {
+          "id": "ee3b3377-e706-412a-a390-ff23d70b9137",
+          "title": "New Business",
+          "items": []
+        },
+        {
+          "id": "cac8a6a2-c2ae-4572-b70d-7f6a65624e2d",
+          "title": "Council Comments",
+          "items": []
+        },
+        {
+          "id": "168891cf-bd41-4fda-a04b-369748f30a48",
+          "title": "Manager's Comments",
+          "items": []
+        },
+        {
+          "id": "cbfe5d92-185a-40bd-b7fa-b3e7143d2db7",
+          "title": "Audience Participation",
+          "items": []
+        },
+        {
+          "id": "eaea2ce5-4797-49b3-be25-f888d3cd5511",
+          "title": "Adjournment",
+          "items": []
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "id": "331e32a3-b021-46fe-a588-e2f84afe6010",
+      "authority": "Solid Waste Authority",
+      "title": "Regular Agenda",
+      "memberTitle": "Council Members",
+      "chairTitle": "Chair",
+      "sections": [
+        {
+          "id": "4ce502a0-a83f-4754-a6c4-2d1abc531b52",
+          "title": "Call to Order",
+          "items": []
+        },
+        {
+          "id": "a936ba92-c046-420b-a53d-ce7cb02d76e5",
+          "title": "Consent Agenda",
+          "items": []
+        },
+        {
+          "id": "e1cc7048-ea1c-40db-b272-6e75827cdb35",
+          "title": "Action Items",
+          "items": []
+        },
+        {
+          "id": "dfdd21d4-8435-41e9-9d9e-c2c36c9f197a",
+          "title": "New Business",
+          "items": []
+        },
+        {
+          "id": "7ec8a940-6723-420c-b349-ec93fee082a8",
+          "title": "Council Comments",
+          "items": []
+        },
+        {
+          "id": "0ebfe298-e0e7-4346-bbaf-adccffd13ba6",
+          "title": "Manager's Comments",
+          "items": []
+        },
+        {
+          "id": "ff20b52e-9378-4b69-bf0e-f8a8fc893bfb",
+          "title": "Audience Participation",
+          "items": []
+        },
+        {
+          "id": "9b2ecf56-ef38-458b-b1fc-fcfe5d64def1",
+          "title": "Adjournment",
+          "items": []
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "id": "dde8afcc-e49a-4fb2-bb40-ea7d186fd63c",
+      "authority": "City Council",
+      "title": "Regular Council Meeting",
+      "memberTitle": "Council Members",
+      "chairTitle": "Chair",
+      "sections": [
+        {
+          "id": "c4cf4636-adc2-4db5-978c-43be55739b8d",
+          "title": "Call to Order",
+          "items": [
+            {
+              "id": "6c83af36-173e-4189-921e-ab3e5acf3b56",
+              "title": "Roll call and quorum",
+              "description": "Confirm attendance and establish quorum.",
+              "action": "pending",
+              "motionBy": "",
+              "secondBy": "",
+              "vote": "",
+              "comments": "",
+              "attachments": []
+            }
+          ]
+        },
+        {
+          "id": "1089f855-0f41-4754-9549-2a714692af9a",
+          "title": "Consent Agenda",
+          "items": [
+            {
+              "id": "79a8fd96-a607-410d-9d03-9251841c1cfe",
+              "title": "Approve prior meeting minutes",
+              "description": "Review and approve minutes from the prior regular meeting.",
+              "action": "pending",
+              "motionBy": "",
+              "secondBy": "",
+              "vote": "",
+              "comments": "",
+              "attachments": []
+            },
+            {
+              "id": "f3a80b13-75fe-4780-9569-bc5717217de2",
+              "title": "Approve claims register",
+              "description": "Review monthly claims register.",
+              "action": "pending",
+              "motionBy": "",
+              "secondBy": "",
+              "vote": "",
+              "comments": "",
+              "attachments": []
+            }
+          ]
+        },
+        {
+          "id": "5e7b0c40-1ab8-4e53-849f-899f286025c5",
+          "title": "Action Items",
+          "items": [
+            {
+              "id": "3ef70f81-b17c-4b63-b9c4-0c4193f96f0f",
+              "title": "Downtown sidewalk repair contract",
+              "description": "Consider award of contract for priority sidewalk panels.",
+              "action": "pending",
+              "motionBy": "",
+              "secondBy": "",
+              "vote": "",
+              "comments": "",
+              "attachments": []
+            }
+          ]
+        },
+        {
+          "id": "552baecf-14f0-47be-b9f9-443ad9ac5fad",
+          "title": "New Business",
+          "items": []
+        },
+        {
+          "id": "06d1e51f-a4a9-4353-9cf3-2c2f177527cd",
+          "title": "Council Comments",
+          "items": []
+        },
+        {
+          "id": "bf959d56-b9f3-421c-8346-d29779b1bcb8",
+          "title": "Manager's Comments",
+          "items": []
+        },
+        {
+          "id": "d4edcb4e-f484-4be7-a822-1e0baaa7161c",
+          "title": "Audience Participation",
+          "items": []
+        },
+        {
+          "id": "36224784-524c-4d10-a756-1c064795aef6",
+          "title": "Adjournment",
+          "items": []
+        }
+      ],
+      "summary": ""
+    }
+  ],
+  "sourceMeetingId": "b67cc8a8-826e-41ac-aaeb-9b6cac3e0d03",
+  "createdAt": "2026-05-20T14:21:03.500Z",
+  "updatedAt": "2026-05-20T15:37:04.807Z"
+}

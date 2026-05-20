@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Meeting Presentation</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="agenda-page-shell">
+      <header class="agenda-page-toolbar">
+        <div class="brand config-brand">
+          <span class="brand-mark">M</span>
+          <div>
+            <strong>Public Agenda</strong>
+            <span>Meeting follow-along</span>
+          </div>
+        </div>
+        <div class="toolbar">
+          <select id="presentationMeeting" title="Select meeting"></select>
+          <select id="presentationPage" title="Select agenda page"></select>
+          <a class="button-link" href="/">Back to clerk view</a>
+        </div>
+      </header>
+
+      <main class="agenda-document" id="agendaDocument"></main>
+    </div>
+
+    <dialog id="itemDialog" class="item-dialog">
+      <form method="dialog">
+        <button class="dialog-close" value="close" aria-label="Close details">×</button>
+      </form>
+      <div id="itemDialogContent"></div>
+    </dialog>
+
+    <script src="/presentation.js"></script>
+  </body>
+</html>

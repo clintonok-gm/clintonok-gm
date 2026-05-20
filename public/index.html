@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Municipal Meetings</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">M</span>
+          <div>
+            <strong>Municipal Meetings</strong>
+            <span>Agendas and minutes</span>
+          </div>
+        </div>
+
+        <button class="primary-action" id="newFromPreviousBtn" type="button">New regular meeting</button>
+        <a class="sidebar-link" href="/config.html">Officials config</a>
+        <a class="sidebar-link" href="/presentation.html">Presentation view</a>
+        <div class="meeting-list-header">
+          <span>Meetings</span>
+          <button class="icon-button" id="refreshBtn" type="button" title="Refresh meetings">↻</button>
+        </div>
+        <div class="meeting-list" id="meetingList"></div>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <div>
+            <label class="eyebrow" for="meetingTitle">Meeting</label>
+            <input id="meetingTitle" class="title-input" autocomplete="off">
+          </div>
+          <div class="toolbar">
+            <select id="meetingStatus" title="Meeting status">
+              <option value="draft">Draft</option>
+              <option value="ready">Ready</option>
+              <option value="approved">Approved</option>
+            </select>
+            <button id="saveBtn" type="button">Save</button>
+            <button id="generateBtn" class="strong" type="button">Generate minutes</button>
+          </div>
+        </header>
+
+        <section class="details-grid" aria-label="Meeting details">
+          <label>
+            <span>Schedule</span>
+            <input id="meetingSchedule" value="First and third Tuesday" disabled>
+          </label>
+          <label>
+            <span>Date</span>
+            <input id="meetingDate" type="date">
+          </label>
+          <label>
+            <span>Location</span>
+            <input id="meetingLocation" autocomplete="off">
+          </label>
+          <label>
+            <span>Attendees</span>
+            <input id="meetingAttendees" placeholder="Names separated by commas" autocomplete="off">
+          </label>
+        </section>
+
+        <section class="board">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Authority Agendas</span>
+              <h2>Agenda items and clerk actions</h2>
+            </div>
+            <div class="heading-actions">
+              <button id="addAgendaBtn" type="button">Add authority</button>
+              <button id="addSectionBtn" type="button">Add section</button>
+            </div>
+          </div>
+          <div id="agendaTabs" class="agenda-tabs" aria-label="Authority agendas"></div>
+          <section class="agenda-details" aria-label="Selected agenda details">
+            <label>
+              <span>Authority</span>
+              <input id="agendaAuthority" autocomplete="organization">
+            </label>
+            <label>
+              <span>Agenda title</span>
+              <input id="agendaTitle" autocomplete="off">
+            </label>
+            <label>
+              <span>Member title</span>
+              <input id="agendaMemberTitle" placeholder="Board, Trustees, Commissioners" autocomplete="off">
+            </label>
+            <label>
+              <span>Chair title</span>
+              <input id="agendaChairTitle" placeholder="Chair, President, Mayor" autocomplete="off">
+            </label>
+            <label class="wide">
+              <span>Agenda summary</span>
+              <textarea id="agendaSummary" placeholder="Optional summary for this authority's actions"></textarea>
+            </label>
+          </section>
+          <div id="sections" class="sections"></div>
+        </section>
+
+        <section class="minutes-panel">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Generated Minutes</span>
+              <h2>Draft minutes</h2>
+            </div>
+            <button id="copyMinutesBtn" type="button">Copy</button>
+          </div>
+          <textarea id="minutesOutput" spellcheck="true" placeholder="Generated minutes will appear here."></textarea>
+        </section>
+      </main>
+    </div>
+
+    <template id="sectionTemplate">
+      <article class="agenda-section">
+        <div class="section-title-row">
+          <input class="section-title" aria-label="Section title">
+          <button class="add-item" type="button">Add item</button>
+        </div>
+        <div class="items"></div>
+      </article>
+    </template>
+
+    <template id="itemTemplate">
+      <div class="agenda-item">
+        <div class="item-grid">
+          <label class="wide">
+            <span>Agenda item</span>
+            <input class="item-title" autocomplete="off">
+          </label>
+          <label>
+            <span>Action</span>
+            <select class="item-action">
+              <option value="pending">Pending</option>
+              <option value="approved">Approved</option>
+              <option value="denied">Denied</option>
+              <option value="tabled">Tabled</option>
+              <option value="completed">Completed</option>
+              <option value="no action">No action</option>
+            </select>
+          </label>
+          <label class="wide">
+            <span>Description</span>
+            <textarea class="item-description"></textarea>
+          </label>
+          <label>
+            <span>Motion by</span>
+            <select class="item-motion"></select>
+          </label>
+          <label>
+            <span>Second by</span>
+            <select class="item-second"></select>
+          </label>
+          <label>
+            <span>Vote</span>
+            <input class="item-vote" placeholder="4-0, voice vote, etc." autocomplete="off">
+          </label>
+          <label class="wide">
+            <span>Clerk comments</span>
+            <textarea class="item-comments"></textarea>
+          </label>
+          <div class="attachments wide">
+            <div class="attachment-header">
+              <span>Documents</span>
+              <label class="file-button">
+                Attach
+                <input class="item-attachment" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
+              </label>
+            </div>
+            <div class="attachment-list"></div>
+          </div>
+        </div>
+      </div>
+    </template>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
